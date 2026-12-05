@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Thoughtfully grown houseplants, considered plant care, and a little more green for everyday life."
+    />
+    <title>Blooming Oasis | Bring the outside in</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg site-nav" aria-label="Main navigation">
+      <div class="container-fluid nav-inner">
+        <a class="navbar-brand brand" href="index.html"
+          ><span class="brand-mark"><i class="bi bi-flower1"></i></span>Blooming
+          Oasis</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Shop</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="product.html">Plants</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#collections">Collections</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html#care">Plant care</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">Our story</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <section class="home-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A slower kind of living</p>
+          <h1>Make room<br />for <em>something</em><br />growing.</h1>
+          <p class="hero-description">
+            Thoughtfully grown plants and the know-how to help them feel at
+            home. Find your next favorite green thing.
+          </p>
+          <a class="btn btn-forest" href="product.html"
+            >Shop plants <i class="bi bi-arrow-up-right"></i
+          ></a>
+          <div class="hero-note">
+            <span class="note-dot"></span> Carefully packed. Happily growing.
+          </div>
+        </div>
+        <div
+          class="hero-image"
+          role="img"
+          aria-label="Sunlit room filled with leafy houseplants"
+        >
+          <div class="hero-image-label">
+            <span>01 / 04</span><span>Find your green</span>
+          </div>
+        </div>
+        <div class="hero-side-note">GROWN WITH INTENTION · SENT WITH CARE</div>
+      </section>
+      <section
+        class="container section-space matcher-section"
+        id="plant-matcher"
+      >
+        <div class="section-heading heading-split">
+          <div>
+            <p class="eyebrow">Your plant, your pace</p>
+            <h2>Let's find your<br /><em>kind of green.</em></h2>
+          </div>
+          <p>
+            A good plant relationship starts with the right match. Tell us a
+            little about your space and we'll find a few leafy companions.
+          </p>
+        </div>
+        <form class="matcher-form" id="plantMatcher">
+          <fieldset>
+            <legend><span>01</span> What kind of light do you have?</legend>
+            <div class="choice-row">
+              <label class="choice-pill"
+                ><input type="radio" name="light" value="low" required /><span
+                  >Low light</span
+                ></label
+              ><label class="choice-pill"
+                ><input type="radio" name="light" value="medium" /><span
+                  >Bright, indirect</span
+                ></label
+              ><label class="choice-pill"
+                ><input type="radio" name="light" value="bright" /><span
+                  >Lots of sunshine</span
+                ></label
+              >
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>02</span> How much care feels right?</legend>
+            <div class="choice-row">
+              <label class="choice-pill"
+                ><input type="radio" name="care" value="easy" required /><span
+                  >Low-fuss, please</span
+                ></label
+              ><label class="choice-pill"
+                ><input type="radio" name="care" value="some" /><span
+                  >A little routine</span
+                ></label
+              ><label class="choice-pill"
+                ><input type="radio" name="care" value="lots" /><span
+                  >I love a project</span
+                ></label
+              >
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>03</span> Are pets part of your home?</legend>
+            <div class="choice-row">
+              <label class="choice-pill"
+                ><input type="radio" name="pets" value="yes" required /><span
+                  >Yes, pet-friendly only</span
+                ></label
+              ><label class="choice-pill"
+                ><input type="radio" name="pets" value="no" /><span
+                  >No pets at home</span
+                ></label
+              >
+            </div>
+          </fieldset>
+          <button class="btn btn-forest" type="submit">
+            Find my plants <i class="bi bi-arrow-right"></i>
+          </button>
+          <div
+            class="matcher-result"
+            id="matcherResult"
+            aria-live="polite"
+          ></div>
+        </form>
+      </section>
+      <section
+        class="green-gallery"
+        aria-label="A glimpse of our plant collection"
+      >
+        <div class="gallery-intro">
+          <p class="eyebrow">A home for every leaf</p>
+          <h2>Small joys.<br /><em>Big green energy.</em></h2>
+          <a href="product.html" class="text-link"
+            >Explore all plants <i class="bi bi-arrow-up-right"></i
+          ></a>
+        </div>
+        <img
+          class="gallery-photo gallery-tall"
+          src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=800&q=85"
+          alt="Lush collection of leafy houseplants"
+          loading="lazy"
+        /><img
+          class="gallery-photo gallery-wide"
+          src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1000&q=85"
+          alt="Potted plants gathered in warm natural light"
+          loading="lazy"
+        /><img
+          class="gallery-photo gallery-small"
+          src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=750&q=85"
+          alt="Close-up of a fresh green leaf"
+          loading="lazy"
+        />
+        <div class="gallery-caption">A little wild, right where you are.</div>
+      </section>
+      <section class="container section-space" id="popular">
+        <div class="section-heading heading-split">
+          <div>
+            <p class="eyebrow">The much-loved ones</p>
+            <h2>Popular <em>houseplants.</em></h2>
+          </div>
+          <a class="text-link" href="product.html"
+            >Shop all plants <i class="bi bi-arrow-up-right"></i
+          ></a>
+        </div>
+        <div class="row g-4 product-grid">
+          <div class="col-6 col-lg-3">
+            <a class="plant-card" href="product.html"
+              ><div class="plant-card-image">
+                <img
+                  src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&w=700&q=85"
+                  alt="Monstera deliciosa in a ceramic pot"
+                  loading="lazy"
+                /><span class="tag">Bestseller</span
+                ><span class="quick-view"
+                  ><i class="bi bi-arrow-up-right"></i
+                ></span>
+              </div>
+              <div class="plant-card-info">
+                <h3>Monstera Deliciosa</h3>
+                <span>From $28</span>
+              </div>
+              <p>Big, beautiful, and easygoing</p></a
+            >
+          </div>
+          <div class="col-6 col-lg-3">
+            <a class="plant-card" href="product.html"
+              ><div class="plant-card-image">
+                <img
+                  src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=700&q=85"
+                  alt="Snake plant with tall upright leaves"
+                  loading="lazy"
+                /><span class="quick-view"
+                  ><i class="bi bi-arrow-up-right"></i
+                ></span>
+              </div>
+              <div class="plant-card-info">
+                <h3>Snake Plant</h3>
+                <span>From $24</span>
+              </div>
+              <p>Forgetting to water? No worries.</p></a
+            >
+          </div>
+          <div class="col-6 col-lg-3">
+            <a class="plant-card" href="product.html"
+              ><div class="plant-card-image">
+                <img
+                  src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=700&q=85"
+                  alt="Trailing pothos plant"
+                  loading="lazy"
+                /><span class="tag tag-new">Easy care</span
+                ><span class="quick-view"
+                  ><i class="bi bi-arrow-up-right"></i
+                ></span>
+              </div>
+              <div class="plant-card-info">
+                <h3>Golden Pothos</h3>
+                <span>From $22</span>
+              </div>
+              <p>A little jungle, wherever you like</p></a
+            >
+          </div>
+          <div class="col-6 col-lg-3">
+            <a class="plant-card" href="product.html"
+              ><div class="plant-card-image">
+                <img
+                  src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=700&q=85"
+                  alt="Peace lily in a bright room"
+                  loading="lazy"
+                /><span class="quick-view"
+                  ><i class="bi bi-arrow-up-right"></i
+                ></span>
+              </div>
+              <div class="plant-card-info">
+                <h3>Peace Lily</h3>
+                <span>From $26</span>
+              </div>
+              <p>Elegant leaves, lovely white blooms</p></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="collection-band" id="collections">
+        <div class="container">
+          <div class="section-heading heading-split">
+            <div>
+              <p class="eyebrow">A thoughtful place to start</p>
+              <h2>Good things grow<br /><em>together.</em></h2>
+            </div>
+            <p>
+              Curated little worlds for wherever you are in your plant journey.
+            </p>
+          </div>
+          <div class="row g-3 collection-grid">
+            <a class="collection-card col-md-4" href="product.html"
+              ><img
+                src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&w=900&q=85"
+                alt="Easy-care plants arranged together"
+                loading="lazy" /><span>01 / BEGINNERS</span>
+              <h3>The Easy Does It Set</h3>
+              <i class="bi bi-arrow-up-right"></i></a
+            ><a class="collection-card col-md-4" href="product.html"
+              ><img
+                src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=85"
+                alt="Pet-friendly greenery in a home"
+                loading="lazy" /><span>02 / PET FRIENDLY</span>
+              <h3>Safe & Sound Greens</h3>
+              <i class="bi bi-arrow-up-right"></i></a
+            ><a class="collection-card col-md-4" href="product.html"
+              ><img
+                src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=900&q=85"
+                alt="Sunlit indoor plant corner"
+                loading="lazy" /><span>03 / BRIGHT SPACES</span>
+              <h3>Sunroom Stories</h3>
+              <i class="bi bi-arrow-up-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="container section-space care-section" id="care">
+        <div class="care-image">
+          <img
+            src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1000&q=85"
+            alt="Hands tending to a houseplant"
+            loading="lazy"
+          /><span class="image-stamp">GROW AT<br />YOUR PACE</span>
+        </div>
+        <div class="care-copy">
+          <p class="eyebrow">A little help goes a long way</p>
+          <h2>Care that makes<br />room to <em>grow.</em></h2>
+          <p>
+            Plant parenthood isn't about getting everything perfect. Our
+            practical guides help you tune in to what your plants need, one
+            season at a time.
+          </p>
+          <ul class="guide-list">
+            <li>
+              <a href="product.html"
+                ><span>01</span> The no-panic watering guide
+                <i class="bi bi-arrow-up-right"></i
+              ></a>
+            </li>
+            <li>
+              <a href="product.html"
+                ><span>02</span> Finding your home's best light
+                <i class="bi bi-arrow-up-right"></i
+              ></a>
+            </li>
+            <li>
+              <a href="product.html"
+                ><span>03</span> Repotting without the drama
+                <i class="bi bi-arrow-up-right"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="membership-band">
+        <div class="container membership-inner">
+          <div>
+            <p class="eyebrow">A nice little perk</p>
+            <h2>Good things for<br /><em>green people.</em></h2>
+          </div>
+          <div>
+            <p>Explore thoughtful plant care and seasonal growing notes.</p>
+            <details class="membership-details">
+              <summary>
+                Explore membership <i class="bi bi-plus-lg"></i>
+              </summary>
+              <div class="membership-content">
+                <p>
+                  Bloom Notes is a collection of seasonal care ideas and stories
+                  from the growers behind our plants.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="about-teaser">
+        <div class="container about-teaser-inner">
+          <span class="eyebrow">ROOTED IN GOOD INTENTIONS</span>
+          <p>
+            We believe a little more green can change the feeling of a whole
+            room — and a whole day.
+          </p>
+          <a class="text-link" href="about.html"
+            >Get to know us <i class="bi bi-arrow-up-right"></i
+          ></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <a class="brand brand-light" href="index.html"
+              ><span class="brand-mark"><i class="bi bi-flower1"></i></span
+              >Blooming Oasis</a
+            >
+            <p>A little more green for everyday life.</p>
+            <a class="footer-email" href="mailto:hello@bloomingoasis.com"
+              >hello@bloomingoasis.com</a
+            >
+          </div>
+          <div class="footer-links">
+            <h2>Explore</h2>
+            <a href="index.html">Shop</a><a href="product.html">Plants</a
+            ><a href="about.html">Our story</a
+            ><a href="contact.html">Contact</a>
+          </div>
+          <div class="footer-links">
+            <h2>We're social</h2>
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram <i class="bi bi-arrow-up-right"></i></a
+            ><a
+              href="https://www.pinterest.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Pinterest <i class="bi bi-arrow-up-right"></i></a
+            ><a href="contact.html#social">Plant notes</a>
+          </div>
+          <div class="footer-time">
+            <time id="currentDateTime">Loading local time...</time>
+            <p>Good days to grow.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Blooming Oasis</span
+          ><span>Grown with intention. Sent with care.</span
+          ><a href="#top">Back to top ↑</a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

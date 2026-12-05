@@ -1,0 +1,1 @@
+Plant photography currently loads from the image URLs used in the HTML and CSS. Local image assets can be added here later.

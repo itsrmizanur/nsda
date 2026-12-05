@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet the Monstera Deliciosa and learn how to care for it.">
+  <title>Monstera Deliciosa | Blooming Oasis</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container-fluid" aria-label="Main navigation">
+      <a class="navbar-brand" href="index.html">Blooming <span>Oasis</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="siteNav"><ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="product.html">Shop Monstera</a></li><li class="nav-item"><a class="nav-link" href="about.html">About</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container product-top py-5">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6"><img class="product-photo" src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&amp;fit=crop&amp;w=1200&amp;q=90" alt="Monstera plant with broad green leaves"></div>
+        <div class="col-lg-6">
+          <p class="eyebrow">A leafy favorite</p>
+          <h1>Monstera <em>Deliciosa</em></h1>
+          <p class="product-price">From $28</p>
+          <p>Big-hearted leaves, easygoing growth, and a little tropical drama. Your Monstera arrives nursery-grown and ready to settle in.</p>
+          <form id="cart-form" class="cart-form">
+            <label class="form-label" for="plant-size">Choose a size</label>
+            <select class="form-select" id="plant-size">
+              <option value="28">Small · 6 inch · $28</option>
+              <option value="42">Medium · 8 inch · $42</option>
+              <option value="64">Large · 10 inch · $64</option>
+            </select>
+            <fieldset class="addon-options mt-3">
+              <legend>Add a little something</legend>
+              <label><input type="checkbox" name="addon" value="18"> Clay pot <span>+$18</span></label>
+              <label><input type="checkbox" name="addon" value="24"> Wooden stand <span>+$24</span></label>
+            </fieldset>
+            <button class="btn btn-forest w-100 mt-3" type="submit">Add to cart</button>
+            <p class="form-feedback" id="cart-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="care-band">
+      <div class="container py-5">
+        <div class="section-heading"><p class="eyebrow">Settle in, leaf by leaf</p><h2>Monstera care notes</h2></div>
+        <div class="row g-4 care-grid">
+          <div class="col-6 col-lg-3"><span>Light</span><strong>Bright, indirect</strong><p>A little morning sun is lovely. Avoid harsh afternoon rays.</p></div>
+          <div class="col-6 col-lg-3"><span>Water</span><strong>When the top dries</strong><p>Check the top 2 inches of soil, then water thoroughly.</p></div>
+          <div class="col-6 col-lg-3"><span>Pet note</span><strong>Keep out of reach</strong><p>Monstera is toxic if chewed by cats or dogs.</p></div>
+          <div class="col-6 col-lg-3"><span>Repot</span><strong>Every 1–2 years</strong><p>Move up one pot size when roots fill the container.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <div class="section-heading"><p class="eyebrow">Growing together</p><h2>Watch the leaves unfold</h2><p>From a new unfurling leaf to a confident climber: give your Monstera bright indirect light, water when the topsoil dries, and a moss pole as it grows.</p></div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" aria-label="Short video of leafy green plants">
+          <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4" type="video/mp4">
+          Your browser does not support embedded video.
+        </video>
+      </div>
+      <p class="video-caption">A little greenery in motion. Video hosted by <a href="https://www.pexels.com/search/videos/monstera/" target="_blank" rel="noopener noreferrer">Pexels</a>.</p>
+    </section>
+
+    <section class="tips-section">
+      <div class="container py-5">
+        <div class="section-heading"><p class="eyebrow">From one plant person to another</p><h2>Plant care tips</h2><p>Share what’s working for your Monstera. Add a public photo link if you’d like.</p></div>
+        <form id="tip-form" class="row g-3">
+          <div class="col-md-4"><label class="form-label" for="tip-name">Your name</label><input class="form-control" id="tip-name" required maxlength="40"></div>
+          <div class="col-md-8"><label class="form-label" for="tip-text">Your care tip</label><input class="form-control" id="tip-text" required maxlength="180" placeholder="What did you learn along the way?"></div>
+          <div class="col-md-8"><label class="form-label" for="tip-photo">Photo link <span class="optional">(optional)</span></label><input class="form-control" id="tip-photo" type="url" placeholder="https://..."></div>
+          <div class="col-md-4 d-flex align-items-end"><button class="btn btn-forest w-100" type="submit">Share tip</button></div>
+        </form>
+        <div class="tip-list" id="tip-list" aria-live="polite">
+          <article class="tip-entry"><div><strong>Maya</strong><p>Rotating mine a little each week keeps the new leaves growing evenly.</p></div></article>
+          <article class="tip-entry"><div><strong>Jordan</strong><p>I check the soil before watering. It’s happier when I let the top layer dry.</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>Blooming Oasis <span class="footer-dot">&bull;</span> Make room to grow.</span><span>Local time: <time class="current-time">Loading...</time></span></div></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

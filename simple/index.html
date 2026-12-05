@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find your next favorite houseplant at Blooming Oasis.">
+  <title>Blooming Oasis | Find your green</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg container-fluid" aria-label="Main navigation">
+      <a class="navbar-brand" href="index.html">Blooming <span>Oasis</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Shop Monstera</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-hero container-fluid">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5 hero-copy">
+          <p class="eyebrow">A little more green, every day</p>
+          <h1>Find your kind of <em>plant life.</em></h1>
+          <p>Thoughtful plants for sunny windowsills, shady corners, and all the life in between.</p>
+          <a class="btn btn-forest" href="#matchmaker">Find my plant <span aria-hidden="true">&darr;</span></a>
+        </div>
+        <div class="col-lg-7">
+          <img class="hero-image" src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="A lush potted houseplant in a bright room">
+        </div>
+      </div>
+    </section>
+
+    <section class="match-section" id="matchmaker">
+      <div class="container py-5">
+        <div class="section-heading">
+          <p class="eyebrow">Three quick questions</p>
+          <h2>Your plant matchmaker</h2>
+          <p>Tell us a little about your space. We’ll find a good place to start.</p>
+        </div>
+        <form id="match-form" class="row g-3 align-items-end">
+          <div class="col-md-4">
+            <label class="form-label" for="sunlight">Light at home</label>
+            <select class="form-select" id="sunlight" required>
+              <option value="bright">Bright, indirect light</option>
+              <option value="low">Low light</option>
+              <option value="sunny">A few hours of direct sun</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label" for="care">Care style</label>
+            <select class="form-select" id="care" required>
+              <option value="easy">Keep it easy</option>
+              <option value="regular">Happy to check in weekly</option>
+              <option value="hands-on">I love a hands-on routine</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label" for="pets">Pets at home?</label>
+            <select class="form-select" id="pets" required>
+              <option value="yes">Yes, pet-friendly please</option>
+              <option value="no">No pets</option>
+            </select>
+          </div>
+          <div class="col-12"><button class="btn btn-forest" type="submit">Show my match</button></div>
+        </form>
+        <div id="match-result" class="result-note" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3">
+        <div><p class="eyebrow">Green favorites</p><h2>Popular houseplants</h2></div>
+        <a class="text-link" href="product.html">Meet the Monstera <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="row g-4">
+        <article class="col-sm-6 col-lg-4 plant-card">
+          <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Trailing green leaves of a pothos plant">
+          <div><p class="eyebrow">Easy care</p><h3>Golden Pothos</h3><p>Trailing leaves, forgiving nature. A lovely first plant.</p></div>
+        </article>
+        <article class="col-sm-6 col-lg-4 plant-card">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="A leafy plant in a clay pot">
+          <div><p class="eyebrow">Statement leaf</p><h3>Monstera Deliciosa</h3><p>Big, bright leaves that make any corner feel alive.</p></div>
+        </article>
+        <article class="col-sm-6 col-lg-4 plant-card">
+          <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="A collection of tropical plants">
+          <div><p class="eyebrow">Low light</p><h3>Parlor Palm</h3><p>A soft, feathery friend for quieter corners.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="collections-section">
+      <div class="container py-5">
+        <div class="section-heading"><p class="eyebrow">Picked with purpose</p><h2>Curated collections</h2></div>
+        <div class="row g-3">
+          <div class="col-md-4"><a class="collection-link" href="product.html"><span>01</span><strong>First-time growers</strong><small>Resilient plants for new routines</small></a></div>
+          <div class="col-md-4"><a class="collection-link" href="product.html"><span>02</span><strong>Pet-aware picks</strong><small>Plants selected for shared spaces</small></a></div>
+          <div class="col-md-4"><a class="collection-link" href="product.html"><span>03</span><strong>Little jungle energy</strong><small>Leafy shapes with room to grow</small></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <div class="section-heading"><p class="eyebrow">Good things to know</p><h2>Plant care guides</h2></div>
+      <div class="guide-list">
+        <a href="product.html"><span>01</span><strong>How to read your plant’s light</strong><span aria-hidden="true">&rarr;</span></a>
+        <a href="product.html"><span>02</span><strong>Watering without the guesswork</strong><span aria-hidden="true">&rarr;</span></a>
+        <a href="product.html"><span>03</span><strong>When it’s time to repot</strong><span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="about-strip">
+      <div class="container py-5 d-md-flex justify-content-between align-items-center gap-4">
+        <div><p class="eyebrow">A note from us</p><h2>About Blooming Oasis</h2><p>We believe a little nature at home makes room for a lot of good. Get to know the people and practices behind our plants.</p></div>
+        <a class="btn btn-outline-forest flex-shrink-0" href="about.html">Our story</a>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <details class="membership">
+        <summary>Join the little green club</summary>
+        <p>Get a monthly plant note, seasonal care reminders, and first look at new arrivals.</p>
+        <form id="club-form" class="d-flex flex-column flex-sm-row gap-2">
+          <label class="visually-hidden" for="club-email">Email address</label>
+          <input class="form-control" id="club-email" type="email" placeholder="Your email address" required>
+          <button class="btn btn-forest" type="submit">Count me in</button>
+        </form>
+        <p class="form-feedback" id="club-feedback" aria-live="polite"></p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>Blooming Oasis <span class="footer-dot">&bull;</span> Make room to grow.</span>
+      <span>Local time: <time class="current-time">Loading...</time></span>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
